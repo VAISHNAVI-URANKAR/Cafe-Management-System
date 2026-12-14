@@ -25,10 +25,10 @@ Pimple Saudagar, Pimpri-Chinchwad, Maharashtra 411027
 - BBQ Burger                                                                                  ₹280
 - Paneer Burger                                                                               ₹220
 - Chicken Burger                                                                              ₹260
-- Crispy Chicken Burger                                                                       
-- Mushroom Swiss Burger
-- Veggie Burger
-- Spicy Burger
+- Crispy Chicken Burger                                                                       ₹290
+- Mushroom Swiss Burger  ₹270
+- Veggie Burger  ₹180
+- Spicy Burger   ₹190
 ## Pizza
 - Margherita
 - Paneer Tikka
