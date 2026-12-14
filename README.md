@@ -30,29 +30,29 @@ Pimple Saudagar, Pimpri-Chinchwad, Maharashtra 411027
 - Veggie Burger  ₹180
 - Spicy Burger   ₹190
 ## Pizza
-- Margherita
-- Paneer Tikka
-- Four Cheese
-- BBQ Chicken
-- Spicy Mexican
-- Mushroom and Olive
-- Pepperoni
+- Margherita ₹320
+- Paneer Tikka  ₹390
+- Four Cheese ₹450
+- BBQ Chicken ₹470
+- Spicy Mexican  ₹390
+- Mushroom and Olive  ₹360
+- Pepperoni   ₹420
 ## Desert
-- Cheesecake
-- Tiramisu
-- Ice Cream Sundae
-- Chocolate Lava Cake
-- Apple Pie
-- Donuts
-- Chocolate Mousse
-- Chocolate Brownie
+- Cheesecake ₹220
+- Tiramisu ₹240
+- Ice Cream Sundae  ₹180
+- Chocolate Lava Cake ₹260
+- Apple Pie ₹210
+- Donuts  ₹150
+- Chocolate Mousse  ₹220
+- Chocolate Brownie ₹180
 ## Combo Offers
-- Breakfast Combo: Cappuccino + Veggie Burger                                                  
-- Lunch Combo: Classic Cheeseburger + Cold Brew + Fries
-- Pizza Combo: Margherita Pizza + Iced Tea
-- Date Combo: Chocolate Lava Cake + Two Cappuccinos
-- Student Combo: Paneer Burger + Chai Latte
-- Dessert Combo: Chocolate Brownie + Ice Cream + Hot Chocolate
+- Breakfast Combo: Cappuccino + Veggie Burger     ₹330                                              
+- Lunch Combo: Classic Cheeseburger + Cold Brew + Fries  ₹420
+- Pizza Combo: Margherita Pizza + Iced Tea ₹430
+- Date Combo: Chocolate Lava Cake + Two Cappuccinos ₹600
+- Student Combo: Paneer Burger + Chai Latte  ₹350
+- Dessert Combo: Chocolate Brownie + Ice Cream + Hot Chocolate ₹400
 ## Popular Cafe Dishes
 - Classic Cheeseburger with Fries
 - Margherita Pizza
